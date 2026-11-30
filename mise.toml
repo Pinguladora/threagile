@@ -30,7 +30,7 @@ go = "1.27.3"
 goreleaser = "2.20.3"
 syft = "1.57.2"
 actionlint = "1.7.12"
-zizmor = "1.33.0"
+zizmor = "1.33.1"
 # Renders the PDF report at run time (the binary runs it when it is on the PATH); the tests and CI render with it.
 "aqua:typst/typst" = "0.15.1"
 # Mutation testing (test:mutation and the CI job).
