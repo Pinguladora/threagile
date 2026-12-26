@@ -26,9 +26,9 @@ go = "1.27.3"
 # Prebuilt releases, not built from source: building golangci-lint took most of
 # a CI job's setup whenever the mise cache missed. Its release must be built with
 # at least the pinned go, or it panics on our go.mod (2.15.0 is built with go1.27).
-"aqua:golangci/golangci-lint" = "2.15.0"
-goreleaser = "2.20.5"
-syft = "1.57.2"
+"aqua:golangci/golangci-lint" = "2.16.0"
+goreleaser = "2.20.6"
+syft = "1.58.0"
 actionlint = "1.7.12"
 zizmor = "1.33.1"
 # Renders the PDF report at run time (the binary runs it when it is on the PATH); the tests and CI render with it.

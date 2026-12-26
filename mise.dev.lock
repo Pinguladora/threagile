@@ -3,44 +3,44 @@
 lockfile_version = 3
 
 [[tools."github:mongodb/kingfisher"]]
-version = "2.22.0"
+version = "v2.23.0"
 backend = "github:mongodb/kingfisher"
-specifiers = ["v2.22.0"]
+specifiers = ["v2.23.0"]
 
 [tools."github:mongodb/kingfisher"."platforms.linux-arm64"]
-checksum = "sha256:a1f9fc8adeac15dfda9925f92335eba1844a74b7cf4200c07c4d758fd1284d66"
-url = "https://github.com/mongodb/kingfisher/releases/download/v2.22.0/kingfisher-linux-arm64.tgz"
-url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/848753981"
+checksum = "sha256:815e053917057bcb0a6726f85b5285dfad8fc5e8efab44365aea042242b79eeb"
+url = "https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-linux-arm64.tgz"
+url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/897138989"
 provenance = "github-attestations"
 
 [tools."github:mongodb/kingfisher"."platforms.linux-x64"]
-checksum = "sha256:a2cbdddbff5d5e779ede609af477ddc517632f7cbc8dd9269b4bb4475f60e0f0"
-url = "https://github.com/mongodb/kingfisher/releases/download/v2.22.0/kingfisher-linux-x64.tgz"
-url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/848753711"
+checksum = "sha256:88cdd642b62d5a324b05bbdf0f66826c59a8eb2e6054bf5b6c3fa5da32652e0e"
+url = "https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-linux-x64.tgz"
+url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/897138304"
 provenance = "github-attestations"
 
 [tools."github:mongodb/kingfisher"."platforms.linux-x64-musl"]
-checksum = "sha256:a2cbdddbff5d5e779ede609af477ddc517632f7cbc8dd9269b4bb4475f60e0f0"
-url = "https://github.com/mongodb/kingfisher/releases/download/v2.22.0/kingfisher-linux-x64.tgz"
-url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/848753711"
+checksum = "sha256:88cdd642b62d5a324b05bbdf0f66826c59a8eb2e6054bf5b6c3fa5da32652e0e"
+url = "https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-linux-x64.tgz"
+url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/897138304"
 provenance = "github-attestations"
 
 [tools."github:mongodb/kingfisher"."platforms.macos-arm64"]
-checksum = "sha256:4327402e4a8371ecef1c75436e7826f7f31ba03982c37a11e6f005ead5e7fde3"
-url = "https://github.com/mongodb/kingfisher/releases/download/v2.22.0/kingfisher-darwin-arm64.tgz"
-url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/848754371"
+checksum = "sha256:e44a5d617feec2230042ec3feedd4565875a6f6110b81c601377d2ab150befbc"
+url = "https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-darwin-arm64.tgz"
+url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/897139499"
 provenance = "github-attestations"
 
 [tools."github:mongodb/kingfisher"."platforms.macos-x64"]
-checksum = "sha256:1d02998b174f5433d38c1dad871aeca3ad1c94fdc28eae932d36a2609e60653e"
-url = "https://github.com/mongodb/kingfisher/releases/download/v2.22.0/kingfisher-darwin-x64.tgz"
-url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/848754265"
+checksum = "sha256:6cf5b249f9c003032fc98a7e678bacfbd1589b1ad03c4ae017ea4814088aa451"
+url = "https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-darwin-x64.tgz"
+url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/897139309"
 provenance = "github-attestations"
 
 [tools."github:mongodb/kingfisher"."platforms.windows-x64"]
-checksum = "sha256:e0a46b8971a265b0a1698cbcce00e1925ad72c051cf56cfef219670dbc4c4b09"
-url = "https://github.com/mongodb/kingfisher/releases/download/v2.22.0/kingfisher-windows-x64.zip"
-url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/848753518"
+checksum = "sha256:10035db3558653701487f4ef76eb5dd1dbe93a7d1ea29c14b8ae05960a502de6"
+url = "https://github.com/mongodb/kingfisher/releases/download/v2.23.0/kingfisher-windows-x64.zip"
+url_api = "https://api.github.com/repos/mongodb/kingfisher/releases/assets/897137984"
 provenance = "github-attestations"
 
 [[tools.hk]]
@@ -80,51 +80,51 @@ signer = "sigstore-oidc:https://github.com/jdx/hk/.github/workflows/release.yml"
 repository_ids = { repository = "922514152" }
 
 [[tools.oxfmt]]
-version = "0.82.0"
-aube = { path = ".mise/locks/mise.dev/oxfmt/0.82.0", digest = "sha256:e6bc909c647bae25cc737d11c27fdde46a28f36a1d1cfa1739a65a851677efcf" }
+version = "0.83.0"
+aube = { path = ".mise/locks/mise.dev/oxfmt/0.83.0", digest = "sha256:1bc46e1d5ff8038ba265c18c8160d12397168d4f7ea6411f0ee5db32b7c1d3b9" }
 backend = "npm:oxfmt"
-specifiers = ["0.82.0"]
+specifiers = ["0.83.0"]
 
 [[tools.oxlint]]
-version = "1.97.0"
+version = "1.98.0"
 backend = "aqua:oxc-project/oxc/oxlint"
-specifiers = ["1.97.0"]
+specifiers = ["1.98.0"]
 
 [tools.oxlint."platforms.linux-arm64"]
-checksum = "sha256:53c4403774bf89b65b9cfd28de9a8566ebd62a3ed0fba13bcc62696adc50a6fc"
+checksum = "sha256:4698e95af76f890d10b1f0df689eec041071329cfc71520e9d4fb358ff9f88fc"
 checksum_source = "mise-versions"
-url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/845076837"
+url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/879562542"
 
 [tools.oxlint."platforms.linux-x64"]
-checksum = "sha256:4bec99880b5826776df4e1bf46f51c80258bd4807281e4bd6a0dba4212dbcef2"
+checksum = "sha256:d2164b6549c2caf308ea755ca5aeab486fe7a0132e1bdc7f29d5f9423d1c559f"
 checksum_source = "mise-versions"
-url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/845077002"
+url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/879562714"
 
 [tools.oxlint."platforms.linux-x64-musl"]
-checksum = "sha256:79c689d7a3c702cbf24c83c8e8d4a9e6e1f5354250e2dcbb50aa8a778a6ad704"
+checksum = "sha256:72eb71df0560331f1277b1158beabe2dc3b807001acd4d33d7f4c1c5bdea4c05"
 checksum_source = "mise-versions"
-url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/845077006"
+url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/879562773"
 
 [tools.oxlint."platforms.macos-arm64"]
-checksum = "sha256:4db3dcb0bf7e0b615a693187382798768b30978192ab94660efba1eec1e19035"
+checksum = "sha256:4502b0981bdcb2baf3742da4a360dd27698e203b71efc40356967bbb5e9297e4"
 checksum_source = "mise-versions"
-url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/845076839"
+url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/879562565"
 
 [tools.oxlint."platforms.macos-x64"]
-checksum = "sha256:ab521295666909850486bb288c61016cf783151c101de8f38ec3c9ed9f2b45db"
+checksum = "sha256:43033b146465082790cefc6cd865242f4409e1b3bcd73fb72223fea3e91a7d4e"
 checksum_source = "mise-versions"
-url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/845076968"
+url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/879562701"
 
 [tools.oxlint."platforms.windows-x64"]
-checksum = "sha256:0097705e1e54856565b37f09a36af6b67166f07db9dbcc607a3a440768961268"
+checksum = "sha256:2b12e721566d7d92d8a89482f85fec7efb246b147a12274f46bed8079b67becf"
 checksum_source = "mise-versions"
-url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/845076994"
+url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.98.0/oxlint-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/oxc-project/oxc/releases/assets/879562708"
 
 [[tools.pinact]]
 version = "5.0.2"
